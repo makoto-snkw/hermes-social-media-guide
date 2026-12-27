@@ -36,13 +36,3 @@ README.md   ← this file (map + short version)
 GUIDE.md    ← the full guide
 ```
 
-## Publishing this repo (Gitea → GitHub)
-
-This repo lives privately on Gitea first. To publish the **same** repo to GitHub later — no second clone, no history rewrite:
-
-```bash
-git remote add github https://github.com/<owner>/<repo>.git
-git push -u github main
-```
-
-Run the [§5 publish-safety checklist](GUIDE.md#5-publish-safety-checklist-run-before-any-repopost-goes-public) on the committed files *and* history before that first GitHub push.
